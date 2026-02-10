@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">eCart</string>
+    <string name="facebook_app_id">1546140493271628</string>
+    <string name="facebook_client_token">901f3e549c212a43e5c4b8fe23e2050a</string>
 </resources>
